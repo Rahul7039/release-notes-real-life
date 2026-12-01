@@ -1,11 +1,10 @@
-# Release Notes From Real Life
+# release-notes-real-life
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![Referral](https://img.shields.io/badge/referral-ggys4frk-green)](https://make.fun/r/ggys4frk)
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Rahul7039/release-notes-real-life/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Rahul7039/release-notes-real-life/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
 One brutally honest changelog line, 160 characters at most, for an everyday habit or minor life bug — entered in the [make.fun bounty](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040).
-
-## The entry
 
 > v1.3: Removed the 'I'll start Monday' feature after 41 consecutive Mondays shipped nothing. Users report no change in behaviour.
 
@@ -17,4 +16,6 @@ One brutally honest changelog line, 160 characters at most, for an everyday habi
 node main.ts /output
 ```
 
-Writes one line to `/output/entry.txt` (UTF-8, no trailing newline). Pure Node 22 standard library, no dependencies, deterministic output.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ggys4frk&utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
